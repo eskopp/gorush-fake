@@ -1,5 +1,8 @@
 # gorush-fake
 
+> [!IMPORTANT]
+> This project is still in active use but no longer developed. The repository is archived.
+
 A tiny stand-in for [GoRush](https://github.com/appleboy/gorush) for local development.
 It accepts the same requests, prints every push to the log and sends nothing to Firebase.
 Use it to check that a `POST /api/push` arrives, not to test real delivery.
